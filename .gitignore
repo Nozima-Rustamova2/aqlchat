@@ -1,0 +1,2 @@
+# Local server logs are not source files.
+*.log
